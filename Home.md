@@ -1,4 +1,8 @@
+![](https://imagedelivery.net/wyrwp3c-j0gDDUWgnE7lig/c9dfa5e7-2df4-48d4-5e4e-a483a5f21500/public)
+
 ## Table of Contents
+
+
 
 1. [Introduction](https://github.com/gandlafbtc/proxnut/wiki/1.-Introduction)
 2. [System Architecture](https://github.com/gandlafbtc/proxnut/wiki/2.-System-Architecture)
